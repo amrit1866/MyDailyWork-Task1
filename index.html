@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Your Name</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="logo">Your<span>Portfolio</span></div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section class="hero">
+    <h1>Hello, I am <span>AMRIT</span></h1>
+    <p>Beginner Web Developer | Learning | Creating | Improving</p>
+    <button class="primary-btn" onclick="scrollToSection('about')">Explore Portfolio</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="card">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <img src="pic.jpg" alt="profile">
+      <p>
+        Engineering student with a strong foundation in programming, data structures, and
+problem-solving. Experienced in Python, web development, and basic backend
+integration through academic projects and hands-on assignments. Quick learner with
+an interest in emerging technologies, software development best practices, and
+building practical, efficient solutions. Seeking opportunities to apply technical skills in
+real-world projects and internships.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="card">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML & CSS</li>
+      <li>JavaScript (Basics)</li>
+      <li>Responsive Web Design</li>
+      <li>Git & GitHub</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>C/C++</li>
+      <li>SQL</li>
+      <li>DSA</li>
+      <li>JAVA</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="card">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+    
+
+      <div class="project">
+        <h3>Quiz App</h3>
+        <p>A basic quiz application with score tracking.</p>
+        <button onclick="openProject('https://github.com/amrit1866/MyDailyWork-Task3.git')">View Project</button>
+      </div>
+
+      <div class="project">
+        <h3>Project Management Tool</h3>
+        <p>A tool to supervise project timelines and tasks.</p>
+        <button onclick="openProject('https://github.com/amrit1866/MyDailyWork-Task_5')">View Project</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="card">
+    <h2>Resume</h2>
+    <p>You can download my resume using the button below.</p>
+    <button class="primary-btn" onclick="downloadResume()">Download PDF Resume</button>
+  </section>
+
+  
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2025 Your Name — All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
